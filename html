@@ -1,0 +1,22 @@
+<template>
+    <lightning-card title="Indian Tricolour" icon-name="custom:custom1">
+        <div class="flag-container">
+            <div class="stripe saffron"></div>
+            
+            <div class="stripe white">
+                <svg viewBox="0 0 100 100" class="chakra">
+                    <circle cx="50" cy="50" r="45" stroke="#000080" stroke-width="2" fill="none" />
+                    <g class="spokes">
+<template for:each={spokes} for:item="spoke">
+                            <line key={spoke.id} x1="50" y1="50" x2="50" y2="5" 
+                                  stroke="#000080" stroke-width="1" 
+                                  transform={spoke.transform} />
+                        </template>
+                    </g>
+</svg>
+            </div>
+
+            <div class="stripe green"></div>
+        </div>
+    </lightning-card>
+</template>
